@@ -2351,7 +2351,8 @@ with tab_party:
         res = get_stats(stats)
         with cols[i % 3]:
             with st.container(border=True):
-                st.markdown(f"<div class='crest'><span class='crest-wrap'>{avatar_img(name, f'alt="{html.escape(name)}"')}"
+                alt_attr = 'alt="' + html.escape(name) + '"'
+                st.markdown(f"<div class='crest'><span class='crest-wrap'>{avatar_img(name, alt_attr)}"
                             "</span></div>",
                             unsafe_allow_html=True)
                 st.markdown(f"### <center>{name}</center>", unsafe_allow_html=True)
